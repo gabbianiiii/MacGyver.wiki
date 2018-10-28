@@ -3,6 +3,7 @@
 * [Examples of every code](#)
 
 get_eom
+
 This method allows you to get the last day of the month, based on today date. EOM information is important in many business processes based on daily data calculations. 
 
 Importing parameters:
